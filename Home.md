@@ -2,6 +2,7 @@
 
 This page is the homepage to a literature review on a interesting field. This line of research features multi-sector neoclassical growth model and asks whether we can open the black box of economic fluctuation at the micro level. In particular, a key question is whether i.i.d. shocks at the sector/firm level can be aggregated to significant macro level shocks instead of cancel each other out.
 
- 
+## People
+ [[Xavier Gabaix]]
 
 
