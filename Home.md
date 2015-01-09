@@ -19,6 +19,16 @@ The collection of related research is carried out in an algorithmic way. For det
 12. [[Andrew Foerster]]
 13. [[Pierre-Daniel Sarte]]
 14. [[Mark Watson]]
+15. [[Timothy Conley]]
+16. [[Bill Dupor]]
+17. [[Asu Ozdaglar]]
+18. [[Alireza Tahbaz-Salehi]]
+19. [[Michael Woodford]]
+20. [[Per Bak]]
+21. [[Kan Chen]]
+22. [[Jose Scheinkman]]
+23. [[Steven Durlauf]]
+24. [[Makoto Nirei]]
 
 ## People (Core)
 1. [[Xavier Gabaix]]
@@ -28,5 +38,8 @@ The collection of related research is carried out in an algorithmic way. For det
 
 ## People (Periphery)
 4. [[Charles Hulten]]
+
+## People (Accidentally Involved)
+
 
 
