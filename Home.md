@@ -29,6 +29,10 @@ The collection of related research is carried out in an algorithmic way. For det
 22. [[Jose Scheinkman]]
 23. [[Steven Durlauf]]
 24. [[Makoto Nirei]]
+25. [[Nico Voigtlander]]
+26. [[Basile Grassi]]
+27. [[Saki Bigio]]
+28. [[Jennifer La'O]]
 
 ## People (Core)
 1. [[Xavier Gabaix]]
