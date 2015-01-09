@@ -9,6 +9,7 @@ This page sketch a researcher-based method of research gathering.
     1. For each paper, find papers that asks a similar/related question and add authors to people list. Determine whether they are core or periphery.
     2. Also find who's citing this paper. Also add authors.
 4. Move on to the next core author. If none is left, consider converged.
+5. After convergence, consider removing "accidentally involved author".
 
 ## Updating
 (TBA)
