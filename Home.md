@@ -4,7 +4,8 @@ This page is the homepage to a literature review on a interesting field. This li
 
 The collection of related research is carried out in an algorithmic way. For details see [[Methodology]].
 
-## People
- [[Xavier Gabaix]]
+## People (Core)
+1. [[Xavier Gabaix]]
+2. [[Vasco Carvalho]]
 
 
