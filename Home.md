@@ -5,11 +5,26 @@ This page is the homepage to a literature review on a interesting field. This li
 The collection of related research is carried out in an algorithmic way. For details see [[Methodology]].
 
 ## People (TBD)
+1. [[John Long]]
+2. [[Charles Plosser]]
+3. [[Julian di Giovanni]]
+4. [[Andrei A. Levchenko]]
+5. [[Isabelle Mejean]]
+6. [[Jean Imbs]]
+7. [[Romain Wacziarg]]
+8. [[Miklos Koren]]
+9. [[Silvana Tenreyro]]
+10. [[Alessio Moro]]
+11. [[John Shea]]
+12. [[Andrew Foerster]]
+13. [[Pierre-Daniel Sarte]]
+14. [[Mark Watson]]
 
 ## People (Core)
 1. [[Xavier Gabaix]]
 2. [[Vasco Carvalho]]
-3. [[Michael Horvath]] (Now he develops apps)
+3. [[Michael Horvath]] (Now he develops apps for biking)
+4. [[Daron Acemoglu]]
 
 ## People (Periphery)
 4. [[Charles Hulten]]
