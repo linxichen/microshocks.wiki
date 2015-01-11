@@ -4,7 +4,7 @@ This page is the homepage to a literature review on a interesting field. This li
 
 The collection of related research is carried out in an algorithmic way. For details see [[Methodology]].
 
-## Questions answered
+## Questions Asked
 1. Can sectoral TFP shocks explain aggregate volatility? Yes, results ranges from 50% to 66% of aggregate volatility in the data can be generated from purely sectoral TFP shocks.
 
 2. Can input input-output linkage amplify **aggregate** shocks? Yes for TFP shocks. Uncertainty shocks and liquidity shocks maybe, only a guy on market this year (Su from Wisconsin) has done it.
