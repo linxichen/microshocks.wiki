@@ -12,7 +12,7 @@ The collection of related research is carried out in an algorithmic way. For det
 3. Does sectoral misallocation of inputs (capital, labor) plays an important role in business cycle? Don't know yet
 
 ## Computational Aspects
-4. Do they solve models in nonlinear way? No. Not even one.
+4. Do they solve models in nonlinear way? No. Not even one. All used perturbation or closed-form solution.
 
 5. Do they incorporate any kind of occasionally binding constraint? No.
 
