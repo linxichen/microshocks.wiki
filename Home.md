@@ -33,6 +33,13 @@ The collection of related research is carried out in an algorithmic way. For det
 26. [[Basile Grassi]]
 27. [[Saki Bigio]]
 28. [[Jennifer La'O]]
+29. [[Bryan Kelly]]
+30. [[Stijn Van Nieuwerburgh]]
+31. [[Hanno Lustig]]
+30. [[Enghin Atalay]]
+31. [[Chad Jones]]
+32. [[Lorenzo Caliendo]]
+33. [[Fernando Parro]]
 
 ## People (Core)
 1. [[Xavier Gabaix]]
