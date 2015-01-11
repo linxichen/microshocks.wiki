@@ -4,6 +4,17 @@ This page is the homepage to a literature review on a interesting field. This li
 
 The collection of related research is carried out in an algorithmic way. For details see [[Methodology]].
 
+## Questions answered
+1. Can sectoral TFP shocks explain aggregate volatility? Yes, results ranges from 50% to 66% of aggregate volatility in the data can be generated from purely sectoral TFP shocks.
+
+2. Can input input-output linkage amplify **aggregate** shocks? Yes for TFP shocks. Uncertainty shocks and liquidity shocks maybe, only a guy on market this year (Su from Wisconsin) has done it.
+
+3. Does sectoral misallocation of inputs (capital, labor) plays an important role in business cycle? Don't know yet
+
+4. Do they solve models in nonlinear way? No. Not even one.
+
+5. Do they incorporate any kind of occasionally binding constraint? No.
+
 ## People (TBD)
 1. [[John Long]]
 2. [[Charles Plosser]]
@@ -52,6 +63,5 @@ The collection of related research is carried out in an algorithmic way. For det
 4. [[Charles Hulten]]
 
 ## People (Accidentally Involved)
-
 
 
