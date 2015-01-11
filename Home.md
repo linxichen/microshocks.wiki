@@ -40,6 +40,7 @@ The collection of related research is carried out in an algorithmic way. For det
 31. [[Chad Jones]]
 32. [[Lorenzo Caliendo]]
 33. [[Fernando Parro]]
+34. [[Hsuan-li Su]]
 
 ## People (Core)
 1. [[Xavier Gabaix]]
