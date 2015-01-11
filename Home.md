@@ -53,6 +53,8 @@ The collection of related research is carried out in an algorithmic way. For det
 32. [[Lorenzo Caliendo]]
 33. [[Fernando Parro]]
 34. [[Hsuan-li Su]]
+35. [[Jean-Noel Barrot]]
+36. [[Julien Sauvagnat]]
 
 ## People (Core)
 1. [[Xavier Gabaix]]
@@ -64,5 +66,4 @@ The collection of related research is carried out in an algorithmic way. For det
 4. [[Charles Hulten]]
 
 ## People (Accidentally Involved)
-
 
