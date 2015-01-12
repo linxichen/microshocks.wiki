@@ -11,7 +11,9 @@ The collection of related research is carried out in an algorithmic way. For det
 
 4. Does international input-output linkage at the firm level generates international business cycle co-movement? Some evidence from [[Johnson 2014 AEJM|Robert Johnson]], [[Julian di Giovanni]], and [[Andrei Levchenko]]
 
-3. Does sectoral misallocation of inputs (capital, labor) plays an important role in business cycle? Don't know yet
+3. Does sectoral misallocation of inputs (capital, labor) plays an important role in business cycle in input-output model? Don't know yet.
+
+5. No one asks questions about monetary policy or fiscal policy yet.
 
 ## Computational Aspects
 4. Do they solve models in nonlinear way? No. Not even one. All used perturbation or closed-form solution.
