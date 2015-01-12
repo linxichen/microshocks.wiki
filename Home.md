@@ -9,7 +9,7 @@ The collection of related research is carried out in an algorithmic way. For det
 
 2. Can input input-output linkage amplify **aggregate** shocks? Yes for TFP shocks. Uncertainty shocks and liquidity shocks maybe, only a guy on market this year (Su from Wisconsin) has done it.
 
-4. Does international input-output linkage at the firm level generates international business cycle co-movement? Some evidence from [[Johnson|Robert Johnson]]
+4. Does international input-output linkage at the firm level generates international business cycle co-movement? Some evidence from [[Johnson 2014 AEJM|Robert Johnson]], [[Julian di Giovanni]], and [[Andrei Levchenko]]
 
 3. Does sectoral misallocation of inputs (capital, labor) plays an important role in business cycle? Don't know yet
 
@@ -21,8 +21,6 @@ The collection of related research is carried out in an algorithmic way. For det
 ## People (TBD)
 1. [[John Long]]
 2. [[Charles Plosser]]
-3. [[Julian di Giovanni]]
-4. [[Andrei A. Levchenko]]
 5. [[Isabelle Mejean]]
 6. [[Jean Imbs]]
 7. [[Romain Wacziarg]]
@@ -31,12 +29,10 @@ The collection of related research is carried out in an algorithmic way. For det
 10. [[Alessio Moro]]
 11. [[John Shea]]
 12. [[Andrew Foerster]]
-13. [[Pierre-Daniel Sarte]]
 14. [[Mark Watson]]
 15. [[Timothy Conley]]
 16. [[Bill Dupor]]
 17. [[Asu Ozdaglar]]
-18. [[Alireza Tahbaz-Salehi]]
 19. [[Michael Woodford]]
 20. [[Per Bak]]
 21. [[Kan Chen]]
@@ -45,16 +41,12 @@ The collection of related research is carried out in an algorithmic way. For det
 24. [[Makoto Nirei]]
 25. [[Nico Voigtlander]]
 26. [[Basile Grassi]]
-27. [[Saki Bigio]]
 28. [[Jennifer La'O]]
 29. [[Bryan Kelly]]
 30. [[Stijn Van Nieuwerburgh]]
 31. [[Hanno Lustig]]
-30. [[Enghin Atalay]]
-31. [[Chad Jones]]
 32. [[Lorenzo Caliendo]]
 33. [[Fernando Parro]]
-34. [[Hsuan-li Su]]
 35. [[Jean-Noel Barrot]]
 36. [[Julien Sauvagnat]]
 37. [[Robert Johnson]]
@@ -64,9 +56,18 @@ The collection of related research is carried out in an algorithmic way. For det
 2. [[Vasco Carvalho]]
 3. [[Michael Horvath]] (Now he develops apps for biking)
 4. [[Daron Acemoglu]]
+5. [[David Baqaee]]
+38. [[Julieta Caunedo]]
+34. [[Hsuan-li Su]]
+30. [[Enghin Atalay]]
+31. [[Chad Jones]]
+27. [[Saki Bigio]]
+18. [[Alireza Tahbaz-Salehi]]
+13. [[Pierre-Daniel Sarte]]
+3. [[Julian di Giovanni]]
+4. [[Andrei Levchenko]]
 
 ## People (Periphery)
 4. [[Charles Hulten]]
 
 ## People (Accidentally Involved)
-
