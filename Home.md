@@ -13,7 +13,7 @@ The collection of related research is carried out in an algorithmic way. For det
 
 3. Does sectoral misallocation of inputs (capital, labor) plays an important role in business cycle in input-output model? Don't know yet.
 
-5. No one asks questions about monetary policy or fiscal policy yet.
+5. Monetary policy or fiscal policy?. [[Imbs et al.|Jean Imbs]] estimates sectoral specific Phillips curve and account for input-output linkage via SURE correction in covariance matrix of shocks. He found that sectoral Phillips aggregates to be significantly different from "Macro" Phillips Curve.
 
 ## Computational Aspects
 1. Judd, Maliar, and Maliar (JMM) had a "computational suite" for solving international business cycle model, up to 400 state variables. Computation is **very slow!!!**. See table 2, 4 in JMM 2011 JEDC
