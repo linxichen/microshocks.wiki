@@ -16,7 +16,7 @@ The collection of related research is carried out in an algorithmic way. For det
 5. No one asks questions about monetary policy or fiscal policy yet.
 
 ## Computational Aspects
-1. Judd, Maliar, and Maliar had a "computational suite" for solving international business cycle model, up to 400 state variables. Ready to use, isomorphic to input-output models?
+1. Judd, Maliar, and Maliar (JMM) had a "computational suite" for solving international business cycle model, up to 400 state variables. Computation is **very slow!!!**. See table 2, 4 in JMM 2011 JEDC
 
 4. Do they solve models in nonlinear way? No. Not even one. All used perturbation or closed-form solution.
 
