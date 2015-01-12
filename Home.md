@@ -9,6 +9,8 @@ The collection of related research is carried out in an algorithmic way. For det
 
 2. Can input input-output linkage amplify **aggregate** shocks? Yes for TFP shocks. Uncertainty shocks and liquidity shocks maybe, only a guy on market this year (Su from Wisconsin) has done it.
 
+4. Does international input-output linkage at the firm level generates international business cycle co-movement? Some evidence from [[Johnson|Johnson]]
+
 3. Does sectoral misallocation of inputs (capital, labor) plays an important role in business cycle? Don't know yet
 
 ## Computational Aspects
@@ -55,6 +57,7 @@ The collection of related research is carried out in an algorithmic way. For det
 34. [[Hsuan-li Su]]
 35. [[Jean-Noel Barrot]]
 36. [[Julien Sauvagnat]]
+37. [[Robert Johnson]]
 
 ## People (Core)
 1. [[Xavier Gabaix]]
