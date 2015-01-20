@@ -70,6 +70,7 @@ The collection of related research is carried out in an algorithmic way. For det
 13. [[Pierre-Daniel Sarte]]
 3. [[Julian di Giovanni]]
 4. [[Andrei Levchenko]]
+5. [[Bernard Herskovic]]
 
 ## People (Periphery)
 4. [[Charles Hulten]]
